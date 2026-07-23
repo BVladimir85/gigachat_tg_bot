@@ -8,8 +8,8 @@ import time
 import uuid
 
 ################## Токены и ключи заменить на свои ##################
-TELEGRAM_BOT_TOKEN = '8209374165:AA0GEYzih0SiSIZbIA2g4sB9Idn4HCDPoNtU'
-GIGACHAT_API_KEY = 'DDAzMDQ4NzI4OG872C0177Q4LEIzMTktMGIyZWR0NmY2YTk2OmQ6MThm814zyTc5Y2ItNGFlMy1h9mU0tTcyZ527M2Zh6TAxNQ=='
+TELEGRAM_BOT_TOKEN = '8209376265:AA0GEYzih0SiSIZbIA255sB9Idn4HCDPoNtU'
+GIGACHAT_API_KEY = 'DDAzMDQ4NzI4OG872C0377Q4LEIzMTktMGIyZWR0NmY2YTk2OmQ6MThm814zyTc5Y2ItNGF5My1h9mU0tTcyZ527M2Zh6TAxNQ=='
 #####################################################################
 
 # Настройка логирования
